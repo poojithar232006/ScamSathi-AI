@@ -1,0 +1,6 @@
+{
+  "name": "ScamSathi AI",
+  "description": "Don't Just Detect Scams. Stop Them Before They Happen. Real-time AI scam analysis, psychological manipulation breakdown, and 60-second safety action plans.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
